@@ -1,0 +1,6 @@
+{
+  "versionCode": 137,
+  "versionName": "1.4.37",
+  "apkUrl": "https://raw.githubusercontent.com/kamaJe122/GroupAlarm-releases/main/GroupAlarm-137.apk",
+  "notes": "修正響鈴時出現兩個畫面\n\n- 修正響鈴時全螢幕和浮動視窗同時出現、有兩組停止鍵的問題，現在同一時間只會有一個\n- 選「浮動視窗」的鬧鐘：使用手機時跳浮動視窗；鎖定或螢幕關著時只用全螢幕\n- 全螢幕開著時又有鬧鐘響，會換成新的內容，不再疊一個浮動視窗\n- 全螢幕 3 秒內沒出現，仍會跳浮動視窗補救"
+}
